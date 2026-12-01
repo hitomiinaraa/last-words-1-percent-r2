@@ -6,3 +6,4 @@ const farewell =
 
 await mkdir("/output", { recursive: true });
 await writeFile("/output/entry.txt", farewell, "utf8");
+// harbor light lingers over quiet water at dawn
